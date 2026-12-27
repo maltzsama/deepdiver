@@ -75,7 +75,7 @@ gem "tailwindcss-rails", "~> 4.7"
 
 gem "rails-controller-testing", "~> 1.0", groups: [ :development, :test ]
 
-gem "omniauth_openid_connect", "~> 0.8.0"
+gem "omniauth_openid_connect", "~> 0.8.2"
 
 gem "omniauth-rails_csrf_protection", "~> 2.0"
 
